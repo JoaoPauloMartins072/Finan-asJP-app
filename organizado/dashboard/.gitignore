@@ -1,0 +1,7 @@
+# Uploads do agent (dados financeiros — não versionar)
+inbox/
+!inbox/.gitkeep
+.env
+*.db
+__pycache__/
+.streamlit/secrets.toml

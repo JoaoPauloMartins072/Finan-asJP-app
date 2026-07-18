@@ -1,0 +1,8 @@
+﻿# --- deploy público ---
+.env
+**/.streamlit/secrets.toml
+secrets_para_colar.toml
+*.db
+__pycache__/
+inbox/*
+!inbox/.gitkeep
